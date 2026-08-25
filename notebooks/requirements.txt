@@ -1,0 +1,6 @@
+librosa
+numpy
+sounddevice
+tensorflow
+joblib
+pygame
